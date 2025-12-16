@@ -81,7 +81,7 @@ function PrivateRoute({ children }: PrivateRouteProps): JSX.Element {
 		const users = usersData?.data || [];
 
 		const remainingUsers = (Array.isArray(users) ? users : []).filter(
-			(user) => user.email !== 'admin@signoz.cloud',
+			(user) => user.email !== 'admin@blucarbone.co',
 		);
 
 		return remainingUsers.length === 1;

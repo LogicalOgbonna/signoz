@@ -305,8 +305,8 @@ export default function Home(): JSX.Element {
 	};
 
 	const showBanner = useMemo(
-		() => !isBannerDismissed && (isCommunityUser || isCommunityEnterpriseUser),
-		[isBannerDismissed, isCommunityUser, isCommunityEnterpriseUser],
+		() => false,
+		[],
 	);
 
 	return (

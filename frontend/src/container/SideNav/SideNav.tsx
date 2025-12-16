@@ -510,10 +510,8 @@ function SideNav({ isPinned }: { isPinned: boolean }): JSX.Element {
 			setLicenseTag('Cloud');
 		} else if (isEnterpriseSelfHostedUser) {
 			setLicenseTag('Enterprise');
-		} else if (isCommunityEnterpriseUser) {
-			setLicenseTag('Free');
-		} else if (isCommunityUser) {
-			setLicenseTag('Community');
+		} else if (isCommunityEnterpriseUser || isCommunityUser) {
+			setLicenseTag('BluCarbone');
 		}
 	}, [
 		isCloudUser,
@@ -901,7 +899,7 @@ function SideNav({ isPinned }: { isPinned: boolean }): JSX.Element {
 											<div className="version-container">
 												<span
 													className={cx('version', changelog && 'version-clickable')}
-													onClick={onClickVersionHandler}
+													// onClick={onClickVersionHandler}
 												>
 													{currentVersion}
 												</span>

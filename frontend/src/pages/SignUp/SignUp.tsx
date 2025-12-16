@@ -197,12 +197,12 @@ function SignUp(): JSX.Element {
 			<div className="signup-page-content">
 				<div className="brand-container">
 					<img
-						src="/Logos/signoz-brand-logo.svg"
+						src="/Logos/blucarbone-brand-logo.svg"
 						alt="logo"
 						className="brand-logo"
 					/>
 
-					<div className="brand-title">SigNoz</div>
+					<div className="brand-title">BluCarbone</div>
 				</div>
 
 				<FormContainer
