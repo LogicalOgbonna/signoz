@@ -25,13 +25,13 @@ function AppLoading(): JSX.Element {
 			<div className="app-loading-content">
 				<div className="brand">
 					<img
-						src="/Logos/signoz-brand-logo.svg"
-						alt="SigNoz"
+						src="/Logos/blucarbone-brand-logo.svg"
+						alt="BluCarbone"
 						className="brand-logo"
 					/>
 
 					<Typography.Title level={2} className="brand-title">
-						SigNoz
+						BluCarbone
 					</Typography.Title>
 				</div>
 
